@@ -1,0 +1,1 @@
+import{d as e,ka as n,u as i}from"./chunk-FOHJ4BIU.js";var a=class r{location=e(n);transform(t){return this.location.prepareExternalUrl(t)}static \u0275fac=function(o){return new(o||r)};static \u0275pipe=i({name:"assetUrl",type:r,pure:!0})};export{a};
