@@ -1,1 +1,0 @@
-import{e,sa as n,x as i}from"./chunk-CYBO5UOV.js";var a=class r{location=e(n);transform(t){return this.location.prepareExternalUrl(t)}static \u0275fac=function(o){return new(o||r)};static \u0275pipe=i({name:"assetUrl",type:r,pure:!0})};export{a};
