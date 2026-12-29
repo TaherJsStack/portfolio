@@ -1,0 +1,1 @@
+import{d as a,f as n}from"./chunk-F7UIO5G7.js";import{Ja as i,Q as e}from"./chunk-Z7KDWBY5.js";var o=class t{strategy=e(a);transform(r){return n.joinWithSlash(this.strategy.getBaseHref(),r)}static \u0275fac=function(s){return new(s||t)};static \u0275pipe=i({name:"assetUrl",type:t,pure:!0})};export{o as a};
